@@ -6,7 +6,7 @@
 
 - 🌱 I'm currently learning **Corpus and AI learning.**
 
-- 💬 Ask me about **Java,Python,Gosu,JavaScript,Shell.**
+- 💬 Ask me about **Java,Python,Gosu,JavaScript and Shell.**
 
 - 📫 How to reach me **rihirofumi@gmail.com**
 
